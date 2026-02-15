@@ -1,0 +1,75 @@
+/* ==============================
+   BOTONES
+============================== */
+.btn-primary,
+.custom-btn {
+    background-color: var(--primary-michis) !important;
+    border: none !important;
+    color: var(--text-dark-michis) !important;
+    font-weight: 600;
+    border-radius: 50px;
+    padding: 10px 25px;
+    transition: 0.3s ease;
+}
+
+.custom-btn:hover {
+    background-color: var(--accent-michis) !important;
+    transform: translateY(-3px);
+}
+
+/* ==============================
+   CARDS MICHIS
+============================== */
+.card-michi {
+    border-radius: 20px !important;
+    /* Fondo suave en tonos pastel, ligero degradado para profundidad */
+    background: linear-gradient(180deg, rgba(252,228,236,0.95), rgba(181,234,215,0.85));
+    border: 1px solid rgba(190,220,215,0.6) !important;
+    color: var(--text-dark-michis);
+    overflow: hidden;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 20px rgba(74,74,74,0.06);
+}
+
+.card-michi:hover {
+    transform: translateY(-6px);
+}
+
+.michi-img-container {
+    height: 250px;
+    overflow: hidden;
+}
+
+.michi-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.card-michi:hover img {
+    transform: scale(1.1);
+}
+
+/* Mejor legibilidad del contenido dentro de las cards */
+.card-michi .card-body {
+    background: transparent;
+    color: var(--text-dark-michis);
+}
+
+.card-michi .card-title-michis {
+    color: var(--color-titulos-card);
+    font-weight: 700;
+}
+
+.card-michi .card-text,
+.card-michi .small,
+.card-michi .text-muted {
+    color: var(--text-light-michis) !important;
+}
+
+.card-michi .badge {
+    background: rgba(255,255,255,0.75);
+    color: var(--text-dark-michis);
+    border: none;
+}
